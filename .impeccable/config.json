@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "sfmono-regular",
+        "createdAt": "2026-12-01T02:19:13.724Z",
+        "reason": "Claude: Tailwind preflight's default monospace stack for code/kbd in compiled CSS; the site renders no monospace text"
+      }
+    ]
+  }
+}

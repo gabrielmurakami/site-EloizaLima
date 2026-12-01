@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T12:00:00+00:00",
+  "title": "Design System: Eloiza Lima, Psicóloga Clínica",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Logo Navy",
+        "canonical": "hsl(217.3 30.6% 23.7%)",
+        "hex": "#2a384f",
+        "tonalRamp": [
+          "hsl(217 15% 15%)",
+          "hsl(217 31% 26%)",
+          "hsl(217 31% 37%)",
+          "hsl(217 31% 48%)",
+          "hsl(217 31% 59%)",
+          "hsl(217 31% 70%)",
+          "hsl(217 31% 82%)",
+          "hsl(217 15% 94%)"
+        ]
+      },
+      "navy-deep": {
+        "role": "neutral",
+        "displayName": "Navy Deep",
+        "canonical": "hsl(217 33% 17%)",
+        "hex": "#1d283a",
+        "tonalRamp": [
+          "hsl(217 18% 15%)",
+          "hsl(217 33% 26%)",
+          "hsl(217 33% 37%)",
+          "hsl(217 33% 48%)",
+          "hsl(217 33% 59%)",
+          "hsl(217 33% 70%)",
+          "hsl(217 33% 82%)",
+          "hsl(217 18% 94%)"
+        ]
+      },
+      "stone": {
+        "role": "secondary",
+        "displayName": "Plane Stone",
+        "canonical": "hsl(180 1% 72%)",
+        "hex": "#b7b8b8",
+        "tonalRamp": [
+          "hsl(180 1% 15%)",
+          "hsl(180 1% 26%)",
+          "hsl(180 1% 37%)",
+          "hsl(180 1% 48%)",
+          "hsl(180 1% 59%)",
+          "hsl(180 1% 70%)",
+          "hsl(180 1% 82%)",
+          "hsl(180 1% 94%)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Overlap Paper",
+        "canonical": "hsl(43 13% 87%)",
+        "hex": "#e2dfd8",
+        "tonalRamp": [
+          "hsl(43 7% 15%)",
+          "hsl(43 13% 26%)",
+          "hsl(43 13% 37%)",
+          "hsl(43 13% 48%)",
+          "hsl(43 13% 59%)",
+          "hsl(43 13% 70%)",
+          "hsl(43 13% 82%)",
+          "hsl(43 7% 94%)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "hsl(218 18% 36%)",
+        "hex": "#4b576c",
+        "tonalRamp": [
+          "hsl(218 10% 15%)",
+          "hsl(218 18% 26%)",
+          "hsl(218 18% 37%)",
+          "hsl(218 18% 48%)",
+          "hsl(218 18% 59%)",
+          "hsl(218 18% 70%)",
+          "hsl(218 18% 82%)",
+          "hsl(218 10% 94%)"
+        ]
+      },
+      "error-light": {
+        "role": "functional",
+        "displayName": "Error Light",
+        "canonical": "hsl(8 80% 78%)",
+        "hex": "#f4a69a",
+        "tonalRamp": [
+          "hsl(8 40% 15%)",
+          "hsl(8 80% 26%)",
+          "hsl(8 80% 37%)",
+          "hsl(8 80% 48%)",
+          "hsl(8 80% 59%)",
+          "hsl(8 80% 70%)",
+          "hsl(8 80% 82%)",
+          "hsl(8 40% 94%)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero sentence only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One per chapter; mobile menu items; Method themes sentence from md."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Method parts, service values, step names, door titles from sm, contact sub-heading, footer statement."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Header name and door titles on phones; the smallest the serif goes."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Paragraph after a headline and the About text, measure ~34rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, descriptions, links and door labels (500 in doors)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Fact and form labels, nav links, step numbers, legal line; sentence case."
+      },
+      "fact": {
+        "displayName": "Fact",
+        "purpose": "Tabular lining numerals over body/label/title for every number and factual value."
+      },
+      "wordmark": {
+        "displayName": "Footer Wordmark",
+        "purpose": "Gloock 400 at 19.9cqi of the content container, leading 0.8, tracking -0.035em; once, aria-hidden."
+      }
+    },
+    "fontFallbacks": [
+      {
+        "name": "Gloock Fallback",
+        "value": "local(Georgia); size-adjust 105.67%; ascent-override 92.27%; descent-override 21.29%; line-gap-override 0%",
+        "purpose": "Metric-matched stand-in for Gloock during swap."
+      },
+      {
+        "name": "Hanken Grotesk Fallback",
+        "value": "local(Arial); size-adjust 99.93%; ascent-override 100.07%; descent-override 30.32%; line-gap-override 0%",
+        "purpose": "Metric-matched stand-in for Hanken Grotesk during swap."
+      }
+    ],
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The only easing for doors, underlines and the text rise."
+      },
+      {
+        "name": "rise",
+        "value": "1.2s ease-out, translateY(0.5em), opacity 0.35 to 1",
+        "purpose": "Text entrance in the hero (0.12s steps) and mobile menu (0.05s steps)."
+      },
+      {
+        "name": "door-ring",
+        "value": "box-shadow 0.4s ease-out, inset 0 0 0 1px currentColor",
+        "purpose": "Door hover/focus state."
+      },
+      {
+        "name": "door-arrow",
+        "value": "transform 0.5s ease-out, translate(3px,-3px)",
+        "purpose": "Arrow shift on door hover."
+      },
+      {
+        "name": "link-line",
+        "value": "background-size 0.5s ease-out",
+        "purpose": "1px underline drawn left to right on hover and aria-current."
+      },
+      {
+        "name": "header",
+        "value": "background-color, border-color 0.5s",
+        "purpose": "Header turns navy 95% with blur after 24px of scroll."
+      },
+      {
+        "name": "field",
+        "value": "border-color 0.3s",
+        "purpose": "Field rule strengthens on focus."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition durations 0.01ms; scroll-behavior auto",
+        "purpose": "Everything collapses to instant."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ],
+    "devAffordances": [
+      {
+        "name": "still",
+        "value": "?still query adds .still to <html> (src/main.tsx), disabling all animations and transitions (src/index.css)",
+        "purpose": "Capture aid so screenshots show the resting page. Not part of the visual system; do not style against it."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Paper Door",
+      "kind": "button",
+      "refersTo": "door-paper",
+      "description": "First primary action on navy (WhatsApp) and the form submit; state is an inset currentColor ring, never a new hue.",
+      "html": "<div class=\"ds-stage\"><a href=\"#\" class=\"ds-door ds-door-paper\">Conversar no WhatsApp <svg class=\"ds-door-arrow\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a></div>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-stage{background:hsl(var(--navy));padding:24px;display:flex;gap:12px;flex-wrap:wrap} .ds-door{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:999px;padding:0 28px;min-height:3.5rem;font:500 1.0625rem/1 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:box-shadow .4s var(--ease-out)} .ds-door:hover,.ds-door:focus-visible{box-shadow:inset 0 0 0 1px currentColor} .ds-door:focus-visible{outline:2px solid currentColor;outline-offset:3px} .ds-door-arrow{transition:transform .5s var(--ease-out)} .ds-door:hover .ds-door-arrow{transform:translate(3px,-3px)} .ds-door-paper{background:hsl(var(--paper));color:hsl(var(--navy))} .ds-door-stone{background:hsl(var(--stone));color:hsl(var(--navy))}"
+    },
+    {
+      "name": "Stone Door",
+      "kind": "button",
+      "refersTo": "door-stone",
+      "description": "Second primary action on navy (Agenda), equal size to the paper door.",
+      "html": "<div class=\"ds-stage\"><a href=\"#\" class=\"ds-door ds-door-stone\">Agendar um horário <svg class=\"ds-door-arrow\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a></div>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-stage{background:hsl(var(--navy));padding:24px;display:flex;gap:12px;flex-wrap:wrap} .ds-door{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:999px;padding:0 28px;min-height:3.5rem;font:500 1.0625rem/1 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:box-shadow .4s var(--ease-out)} .ds-door:hover,.ds-door:focus-visible{box-shadow:inset 0 0 0 1px currentColor} .ds-door:focus-visible{outline:2px solid currentColor;outline-offset:3px} .ds-door-arrow{transition:transform .5s var(--ease-out)} .ds-door:hover .ds-door-arrow{transform:translate(3px,-3px)} .ds-door-paper{background:hsl(var(--paper));color:hsl(var(--navy))} .ds-door-stone{background:hsl(var(--stone));color:hsl(var(--navy))}"
+    },
+    {
+      "name": "Large Door",
+      "kind": "custom",
+      "refersTo": "door-lg",
+      "description": "From md, an 8rem pill holding a serif title and grotesk description; a 3.5rem pill with title only on phones.",
+      "html": "<div class=\"ds-stage\"><a href=\"#\" class=\"ds-door ds-door-stone ds-door-lg\"><span class=\"ds-lg-t\">Escolher um horário</span><span class=\"ds-lg-d\">Veja os horários livres na agenda e reserve direto.</span><svg class=\"ds-door-arrow\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a></div>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-stage{background:hsl(var(--navy));padding:24px;display:flex;gap:12px;flex-wrap:wrap} .ds-door{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:999px;padding:0 28px;min-height:3.5rem;font:500 1.0625rem/1 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:box-shadow .4s var(--ease-out)} .ds-door:hover,.ds-door:focus-visible{box-shadow:inset 0 0 0 1px currentColor} .ds-door:focus-visible{outline:2px solid currentColor;outline-offset:3px} .ds-door-arrow{transition:transform .5s var(--ease-out)} .ds-door:hover .ds-door-arrow{transform:translate(3px,-3px)} .ds-door-paper{background:hsl(var(--paper));color:hsl(var(--navy))} .ds-door-stone{background:hsl(var(--stone));color:hsl(var(--navy))} .ds-door-lg{min-height:8rem;justify-content:flex-start;gap:24px;padding:0 40px;width:100%} .ds-lg-t{font:400 clamp(1.75rem,2.9vw,2.625rem)/1.1 Gloock,'Gloock Fallback',Georgia,serif;letter-spacing:-.012em;flex:1} .ds-lg-d{font:400 1.0625rem/1.6 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;color:hsl(var(--navy)/.8);flex:1;max-width:28rem} .ds-door-lg .ds-door-arrow{width:32px;height:32px} @media (max-width:767px){.ds-door-lg{min-height:3.5rem;padding:0 24px} .ds-lg-t{font-size:1.375rem} .ds-lg-d{display:none}}"
+    },
+    {
+      "name": "Header Door",
+      "kind": "button",
+      "refersTo": "door-header",
+      "description": "Quiet outline pill in the header; paper 40% border, full paper on hover.",
+      "html": "<div class=\"ds-stage\"><a href=\"#\" class=\"ds-hdoor\">Agendar</a></div>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-stage{background:hsl(var(--navy));padding:24px} .ds-hdoor{display:inline-flex;align-items:center;border:1px solid hsl(var(--paper)/.4);border-radius:999px;padding:8px 20px;font:400 .9375rem/1.45 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;letter-spacing:.005em;color:hsl(var(--paper));text-decoration:none;transition:border-color .3s,box-shadow .4s var(--ease-out)} .ds-hdoor:hover{border-color:hsl(var(--paper));box-shadow:inset 0 0 0 1px currentColor} .ds-hdoor:focus-visible{outline:2px solid currentColor;outline-offset:3px}"
+    },
+    {
+      "name": "Underline Field (dark)",
+      "kind": "input",
+      "refersTo": "field-dark",
+      "description": "Boxless input on navy, as shipped in the contact form: stone 45% rule that turns full paper and doubles on focus.",
+      "html": "<div class=\"ds-stage\"><label class=\"ds-label\" for=\"ds-f\">Nome</label><input id=\"ds-f\" class=\"ds-field\" placeholder=\"Como posso te chamar\"></div>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-stage{background:hsl(var(--navy));padding:24px} .ds-label{display:block;font:400 .9375rem/1.45 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;color:hsl(var(--stone))} .ds-field{width:100%;background:transparent;border:0;border-bottom:1px solid hsl(var(--stone)/.45);padding:12px 0;font:400 1.0625rem/1.6 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;color:hsl(var(--paper));caret-color:hsl(var(--paper));outline:none;transition:border-color .3s} .ds-field::placeholder{color:hsl(var(--stone)/.8)} .ds-field:focus{border-bottom-color:hsl(var(--paper));box-shadow:0 1px 0 0 hsl(var(--paper))}"
+    },
+    {
+      "name": "Header Nav",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Logo plus serif name, grotesk links; the current section draws a 1px underline left to right.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\">Eloiza Lima</span><a href=\"#\" class=\"ds-link\">Sobre</a><a href=\"#\" class=\"ds-link\" aria-current=\"true\">Abordagem</a><a href=\"#\" class=\"ds-link\">Atendimento</a></nav>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-nav{background:hsl(var(--navy)/.95);display:flex;align-items:center;gap:36px;padding:0 24px;height:4.5rem;border-bottom:1px solid hsl(var(--stone)/.15)} .ds-brand{font:400 1.375rem/1 Gloock,'Gloock Fallback',Georgia,serif;letter-spacing:-.01em;color:hsl(var(--paper));margin-right:auto} .ds-link{font:400 .9375rem/1.45 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;color:hsl(var(--paper)/.8);text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-size:0% 1px;background-position:0 100%;background-repeat:no-repeat;padding-bottom:2px;transition:background-size .5s var(--ease-out),color .3s} .ds-link:hover,.ds-link[aria-current=true]{background-size:100% 1px;color:hsl(var(--paper))} .ds-link:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}"
+    },
+    {
+      "name": "Fact Rail",
+      "kind": "custom",
+      "refersTo": "fact-value",
+      "description": "Hero and About rail: labels over tabular values, cells divided by hairlines.",
+      "html": "<dl class=\"ds-rail\"><div><dt>Formato</dt><dd>Online, por vídeo</dd></div><div><dt>Horário</dt><dd>Seg a sex · 18h–22h</dd></div><div><dt>Sessão</dt><dd>1 hora, individual</dd></div><div><dt>Registro</dt><dd>CRP 06/220078</dd></div></dl>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-rail{display:grid;grid-template-columns:repeat(4,1fr);margin:0;background:hsl(var(--navy));border-top:1px solid hsl(var(--stone)/.2);padding:0 24px} .ds-rail>div{padding:24px 0 24px 20px;border-left:1px solid hsl(var(--stone)/.2)} .ds-rail>div:first-child{border-left:0;padding-left:0} .ds-rail dt{font:400 .9375rem/1.45 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;color:hsl(var(--stone)/.8)} .ds-rail dd{margin:4px 0 0;font:400 .9375rem/1.45 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;font-variant-numeric:tabular-nums lining-nums;letter-spacing:.01em;color:hsl(var(--paper))}"
+    },
+    {
+      "name": "Service Cells",
+      "kind": "card",
+      "refersTo": "fact-label-paper",
+      "description": "Paper-chapter 3-column grid with the headline in the first cell; each cell opened by a navy 25% hairline, never boxed.",
+      "html": "<div class=\"ds-svc\"><h2>Como é o atendimento.</h2><div><p class=\"k\">Duração</p><p class=\"v\">1 hora</p><p class=\"d\">Tempo para chegar, conversar e fechar a sessão sem correria.</p></div><div><p class=\"k\">Horários</p><p class=\"v\">Seg a sex, das 18h às 22h</p><p class=\"d\">Sábados a combinar.</p></div></div>",
+      "css": ":host{--navy:217.3 30.6% 23.7%;--navy-deep:217 33% 17%;--stone:180 1% 72%;--paper:43 13% 87%;--ink-soft:218 18% 36%;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-svc{background:hsl(var(--paper));color:hsl(var(--navy));padding:32px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:56px 40px} .ds-svc h2{margin:0;font:400 clamp(2.5rem,5vw,4.5rem)/1.03 Gloock,'Gloock Fallback',Georgia,serif;letter-spacing:-.02em} .ds-svc>div{border-top:1px solid hsl(var(--navy)/.25);padding-top:20px} .ds-svc p{margin:0} .ds-svc .k{font:400 .9375rem/1.45 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;color:hsl(var(--ink-soft))} .ds-svc .v{margin-top:12px;font:400 clamp(1.75rem,2.9vw,2.625rem)/1.1 Gloock,'Gloock Fallback',Georgia,serif;letter-spacing:-.012em;font-variant-numeric:tabular-nums lining-nums} .ds-svc .d{margin-top:12px;font:400 1.0625rem/1.6 'Hanken Grotesk','Hanken Grotesk Fallback',system-ui,sans-serif;color:hsl(var(--navy)/.8);max-width:26rem}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Papel e Tinta do Ψ",
+    "overview": "The system takes its palette from the Ψ logo, deep navy ground, stone grey and a warm off-white, and then gets out of the way. The logo itself appears as the real PNG at its native colours, set on a navy that matches its ground exactly, so it sits in the page without a seam. Nothing else is decorative: there are no drawn shapes, no scroll-linked figures, no ornaments. Structure, large type, and 1px hairlines carry the page.\n\nThe page is a sequence of full-bleed chapters alternating navy and paper. Density is low and type is large: a sharp contemporary serif at a single weight speaks at headline sizes, a calm grotesk carries everything practical, and every fact (hours, duration, registration number, phone, year) sits in one tabular register under a hairline. Interactive elements are flat pills; their state is an inset 1px ring in their own text colour and a small arrow shift, never a new fill.\n\nMotion is limited to a short text rise on first paint and quiet state transitions, all on one ease-out curve with no bounce. Under reduced motion everything collapses to instant.",
+    "keyCharacteristics": [
+      "Logo-sampled palette only: navy, stone, paper, plus navy-deep and ink-soft.",
+      "Full-bleed chapters alternating navy and paper; footer drops to navy-deep.",
+      "The logo PNG as-is is the only brand image; a 4:5 portrait of Eloiza is the only photograph the system admits.",
+      "Pill \"doors\" whose state is an inset currentColor ring and an arrow shift, never a new hue.",
+      "Facts in tabular lining numerals under 1px hairlines.",
+      "No shadows, no cards, no decorative shapes."
+    ],
+    "rules": [
+      {
+        "name": "The Logo-Only Rule",
+        "body": "Every surface, line and text colour is navy, stone or paper (or navy-deep and ink-soft) at some opacity. There is no accent hue; error light is the only functional exception.",
+        "section": "colors"
+      },
+      {
+        "name": "The Chapter Alternation Rule",
+        "body": "Sections are full-bleed and alternate: navy hero, paper About, navy Method, paper Services, navy Appointment (with the contact form inside it), navy-deep footer. A paper chapter is a whole-section class that flips ground, text and selection together; never place a paper panel inside a navy chapter.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Lines are 1px in the chapter's text colour at reduced alpha: stone at 15–30% on navy, navy at 25% on paper. A hairline opens every column, fact cell, step and sub-block; it replaces every box.",
+        "section": "colors"
+      },
+      {
+        "name": "The Role Scale Rule",
+        "body": "Text sizes come only from the seven roles (display, headline, title, title-sm, lede, body, label). A new size means a new role in the config, not an inline value.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Register Rule",
+        "body": "Facts appear in exactly one register: tabular lining numerals under a hairline, sentence-case label above in stone or ink-soft. Never a badge, chip or oversized stat.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single Weight Serif Rule",
+        "body": "Gloock is used at 400 only, and never below title-sm (1.375rem).",
+        "section": "typography"
+      },
+      {
+        "name": "The Wordmark Rule",
+        "body": "The footer closes on \"Eloiza Lima\" in Gloock at 19.9cqi of the content container (the container is an inline-size query container), leading 0.8, tracking -0.035em, so the word spans the grid edge to edge at every width. It is decorative (aria-hidden) and appears once.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stroke-Not-Shadow Rule",
+        "body": "To mark a state, draw a 1px line in the element's own text colour; never lift anything with a shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill-Or-Square Rule",
+        "body": "A control is a pill; content is square. No intermediate radius, no rounded cards.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Logo-As-Is Rule",
+        "body": "The Ψ appears only as the logo PNG at its native colours on the navy ground, in the hero and the header. Never redraw, recolour, decompose or animate it.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** take every colour from navy, stone and paper (plus navy-deep and ink-soft), varying opacity rather than hue.",
+      "**Do** alternate full-bleed navy and paper chapters and flip text, rules and selection with the chapter.",
+      "**Do** show interactive state with an inset 1px currentColor ring, an underline drawn in, or an opacity change; keep the fill the same hue.",
+      "**Do** pick text sizes from the seven named roles and keep both metric-matched fallback faces in every font stack.",
+      "**Do** set every fact in tabular lining numerals under a 1px hairline with a sentence-case label.",
+      "**Do** give the two primary actions (WhatsApp and Agenda) identical size and shape, side by side.",
+      "**Do** keep motion to the text rise and state transitions on `cubic-bezier(0.16, 1, 0.3, 1)`, 0.3–1.2s.",
+      "**Do** keep icons as line icons at 1.5 stroke, 16–32px, inside doors."
+    ],
+    "donts": [
+      "**Don't** add a hue outside the logo palette, a gradient, or a coloured accent for emphasis.",
+      "**Don't** use drop shadows, raised cards, or boxed panels.",
+      "**Don't** add decorative shapes, illustrations, scroll-linked figures, or a redrawn Ψ; the logo PNG appears as-is.",
+      "**Don't** use stock photography; the only photograph is Eloiza's own portrait.",
+      "**Don't** set labels in uppercase or letter-spaced small caps, and don't put an eyebrow line above headlines.",
+      "**Don't** use the serif below title-sm (1.375rem) or at any weight other than 400.",
+      "**Don't** animate with bounce, spring overshoot, or scale pops.",
+      "**Don't** show facts as badges, chips or oversized statistics."
+    ]
+  }
+}
