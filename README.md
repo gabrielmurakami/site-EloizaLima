@@ -1,73 +1,86 @@
-# Welcome to your Lovable project
+# Eloiza Lima · Psicóloga Clínica
 
-## Project info
+Site institucional de página única da psicóloga **Eloiza Lima** (CRP 06/220078), com atendimento online em Terapia Cognitivo-Comportamental (TCC).
 
-**URL**: https://lovable.dev/projects/46c2ada3-28ae-4a25-b89a-7510bf09e7d7
+🌐 **Produção:** [eloizalima.com.br](https://eloizalima.com.br)
 
-## How can I edit this code?
+## Sobre o projeto
 
-There are several ways of editing your application.
+O site apresenta a profissional, sua abordagem e o formato de atendimento, e leva o visitante a um primeiro contato pelo **WhatsApp** ou a um agendamento pelo **Calendly**.
 
-**Use Lovable**
+Seções da página (`src/pages/Index.tsx`):
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/46c2ada3-28ae-4a25-b89a-7510bf09e7d7) and start prompting.
+| Seção | Componente | Âncora |
+| --- | --- | --- |
+| Abertura | `Hero.tsx` | — |
+| Sobre | `About.tsx` | `#sobre` |
+| Abordagem | `Method.tsx` | `#abordagem` |
+| Atendimento | `Services.tsx` | `#atendimento` |
+| Agendar | `Appointment.tsx` | `#agendar` |
+| Rodapé / contato | `Footer.tsx` | `#contato` |
 
-Changes made via Lovable will be committed automatically to this repo.
+## Tecnologias
 
-**Use your preferred IDE**
+- [React 18](https://react.dev) + [TypeScript](https://www.typescriptlang.org)
+- [Vite](https://vite.dev)
+- [Tailwind CSS](https://tailwindcss.com) (scaffold inicial do shadcn/ui via Lovable)
+- [Lenis](https://lenis.darkroom.engineering) para rolagem suave
+- [lucide-react](https://lucide.dev) para ícones
+- [EmailJS](https://www.emailjs.com) para o formulário de contato (`Contact.tsx`, atualmente fora da página)
+- Fontes auto-hospedadas: **Gloock** (títulos) e **Hanken Grotesk** (texto), em `public/fonts/`
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Estrutura
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+src/
+├── assets/          # logo e imagens
+├── components/      # seções da página e ícones
+├── lib/
+│   ├── site.ts      # links e dados de contato (WhatsApp, Calendly, e-mail, redes, CRP) e itens do menu
+│   └── smooth-scroll.ts
+├── pages/           # Index e NotFound
+└── index.css        # tokens de cor e tipografia
+public/              # fontes, favicon, og-image, robots.txt, 404.html
+DESIGN.md            # sistema visual (cores, tipografia, componentes)
+PRODUCT.md           # público, propósito e restrições do produto
 ```
 
-**Edit a file directly in GitHub**
+Para alterar telefone, links ou o menu, edite apenas `src/lib/site.ts`.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Rodando localmente
 
-**Use GitHub Codespaces**
+Requer Node.js 18+ e npm.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```sh
+npm install
+npm run dev       # servidor em http://localhost:8080
+```
 
-## What technologies are used for this project?
+Outros scripts:
 
-This project is built with:
+```sh
+npm run build     # gera a build de produção em dist/
+npm run preview   # serve a build localmente
+npm run lint      # ESLint
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Deploy
 
-## How can I deploy this project?
+O site é publicado no **GitHub Pages** com domínio próprio (`eloizalima.com.br`).
 
-Simply open [Lovable](https://lovable.dev/projects/46c2ada3-28ae-4a25-b89a-7510bf09e7d7) and click on Share -> Publish.
+```sh
+npm run deploy
+```
 
-## Can I connect a custom domain to my Lovable project?
+O comando roda a build (`predeploy`) e publica a pasta `dist/` com o pacote `gh-pages`, já incluindo `.nojekyll` e o `CNAME`.
 
-Yes, you can!
+## Diretrizes de conteúdo
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+O conteúdo segue o Código de Ética Profissional do Psicólogo (CFP):
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+- sem depoimentos de pacientes;
+- sem promessas de cura ou de resultados;
+- sem divulgação de preços;
+- o sigilo profissional deve estar sempre declarado.
+
+Detalhes de identidade visual em [`DESIGN.md`](DESIGN.md) e de produto em [`PRODUCT.md`](PRODUCT.md).
